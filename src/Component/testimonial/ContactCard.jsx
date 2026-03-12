@@ -22,15 +22,75 @@ export default function ContactCard() {
       flex flex-col justify-center
       "
     >
-      <h3 className="text-[20px] sm:text-[22px] md:text-[24px] lg:text-[28px] font-semibold">
+      <h3
+        className="
+  font-dmsans
+  font-medium
+  text-white
+
+  text-[24px]
+  sm:text-[28px]
+  md:text-[32px]
+  lg:text-[40px]
+
+  leading-[100%]
+  tracking-[0]
+pb-[10px]
+
+  "
+      >
         Get in Touch
       </h3>
 
-      <p className="mt-6 sm:mt-7 md:mt-8 lg:mt-10 text-[13px] sm:text-sm border-b border-white/40 pb-2">
+      <p
+        className="
+  font-dmsans
+  font-normal
+  italic
+
+  text-white/70
+
+  text-[14px]
+  sm:text-[16px]
+  lg:text-[20px]
+
+  leading-[24px]
+  lg:leading-[70px]
+
+  tracking-[0]
+
+  border-b
+  border-white/40
+  "
+        // mt-[24px]
+        // pb-[10px]
+      >
         Email – connect@saa.ai
       </p>
 
-      <p className="mt-4 sm:mt-5 md:mt-6 text-[13px] sm:text-sm border-b border-white/40 pb-2">
+      <p
+        className="
+  font-dmsans
+  font-normal
+  italic
+
+  text-white/70
+
+  text-[14px]
+  sm:text-[16px]
+  lg:text-[20px]
+
+  leading-[24px]
+  lg:leading-[70px]
+
+  tracking-[0]
+
+  border-b
+  border-white/40
+  "
+        // mt-[16px]
+        // pb-[10px]
+      >
         Phone – +91 1800-123-4567
       </p>
 
@@ -43,6 +103,7 @@ export default function ContactCard() {
         rounded-[12px]
         text-sm lg:text-base
         w-fit
+ml-auto
         "
       >
         Contact Us

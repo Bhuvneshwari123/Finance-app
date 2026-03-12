@@ -30,13 +30,13 @@ export default function ContactSection() {
           </h1>
 
           {/* Cards container */}
-          <div className="mt-12 flex flex-col items-center gap-6 lg:block">
+          <div className="mt-12 flex flex-col items-start gap-6 lg:block">
             {/* Phone */}
             <div
               className="
-      bg-white/70 backdrop-blur-md p-6 rounded-[16px] w-[300px] sm:w-[350px] shadow-lg
-      lg:absolute lg:left-[-5%] lg:top-[65%]
-      "
+    bg-white/70 backdrop-blur-md p-6 rounded-[16px] w-[300px] sm:w-[350px] shadow-lg
+    lg:absolute lg:left-[-5%] lg:top-[65%] text-left
+    "
             >
               <p className="text-gray-500 text-sm">Phone Number</p>
               <p className="font-semibold text-gray-800">+91 1800-123-4567</p>
@@ -45,9 +45,9 @@ export default function ContactSection() {
             {/* Email */}
             <div
               className="
-      bg-white/70 backdrop-blur-md p-6 rounded-[16px] w-[300px] sm:w-[350px] shadow-lg
-      lg:absolute lg:right-[-7%] lg:top-[-10%]
-      "
+    bg-white/70 backdrop-blur-md p-6 rounded-[16px] w-[300px] sm:w-[350px] shadow-lg
+    lg:absolute lg:right-[-7%] lg:top-[-10%] text-left
+    "
             >
               <p className="text-gray-500 text-sm">Email</p>
               <p className="font-semibold text-gray-800">connect@saa.ai</p>
@@ -56,11 +56,11 @@ export default function ContactSection() {
             {/* Head Office */}
             <div
               className="
-      bg-white/70 backdrop-blur-md p-6 rounded-[16px]
-      w-[300px] sm:w-[450px] lg:w-[530px]
-      shadow-lg z-30
-      lg:absolute lg:right-[-10%] lg:bottom-[-70%]
-      "
+    bg-white/70 backdrop-blur-md p-6 rounded-[16px]
+    w-[300px] sm:w-[450px] lg:w-[530px]
+    shadow-lg z-30
+    lg:absolute lg:right-[-10%] lg:bottom-[-70%] text-left
+    "
             >
               <p className="text-gray-500 text-sm">Head Office</p>
               <p className="font-semibold text-gray-800 text-sm">

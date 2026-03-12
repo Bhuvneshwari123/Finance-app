@@ -45,11 +45,14 @@ export default function TestimonialSection() {
           mb-8
 
           lg:absolute
-          lg:left-[150px]
-          lg:-bottom-[70px]
+md:left-[80px]
+lg:left-[150px]
+
           z-30
           "
           >
+            {/* lg:left-[150px]
+          lg:-bottom-[70px] */}
             <img
               src="/src/assets/images/testimonial/testimonial2.jpg"
               className="
@@ -90,8 +93,9 @@ export default function TestimonialSection() {
           text-center lg:text-left
           gap-[20px] lg:gap-[40px]
           px-6 lg:px-20
-          lg:ml-[460px]
+lg:ml-[460px] md:ml-[260px]
           "
+            // lg:ml-[460px]
           >
             <div className="max-w-[387px]">
               <p className="uppercase text-[14px] lg:text-[18px] font-bold tracking-[0.2em] text-[#D3BD00]">
@@ -100,17 +104,21 @@ export default function TestimonialSection() {
 
               <h2
                 className="
-              text-white
-              text-[26px]
-              sm:text-[34px]
-              lg:text-[60px]
+  font-dmsans
+  font-medium
+  text-white
+  mt-[16px]
 
-              leading-[32px]
-              sm:leading-[40px]
-              lg:leading-[60px]
+  text-[28px]
+  sm:text-[34px]
+  lg:text-[60px]
 
-              font-medium mt-[16px]
-              "
+  leading-[100%]
+  tracking-[0]
+
+  max-w-[387px]
+  text-left
+  "
               >
                 Hear What Our Clients
                 <br />
@@ -118,8 +126,19 @@ export default function TestimonialSection() {
               </h2>
             </div>
 
-            <div className="max-w-[344px]">
-              <p className="text-[#9CA3AF] text-[14px] lg:text-[16px] leading-[26px] mt-[10px] lg:mt-[35px]">
+            <div className="max-w-[346px]">
+              <p
+                className="
+    font-dmsans
+    font-normal
+    text-[#9CA3AF]
+    opacity-80
+    text-[14px] lg:text-[16px]
+    leading-[26px]
+    tracking-[0]
+    mt-[10px] lg:mt-[45px]
+  "
+              >
                 We take pride in providing exceptional financial services to our
                 valued clients. Don't just take our word for it – read what our
                 satisfied customers have to say about their experience with us.
@@ -146,19 +165,21 @@ export default function TestimonialSection() {
       {/* CARDS */}
       <div
         className="
-        relative
-        flex flex-col
-        items-center
-        gap-[30px]
-        mt-[60px]
+  relative
+  flex flex-col
+  items-center
+  gap-[30px]
+  mt-[60px]
 
-        lg:absolute
-        lg:flex-row
-        lg:gap-[80px]
-        lg:top-[410px]
-        lg:left-[520px]
-        z-20
-        "
+  xl:absolute
+  xl:flex-row
+  xl:gap-[80px]
+  xl:top-[410px]
+  md:left-[50px]
+  xl:left-[520px]
+
+  z-20
+"
       >
         <ClientCard />
         <ContactCard />

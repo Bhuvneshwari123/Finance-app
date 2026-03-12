@@ -33,7 +33,9 @@ export default function ClientCard() {
 
       <p
         className="
-        text-gray-600
+        font-dmsans
+  font-normal
+  text-[#757575]
         text-[13px] sm:text-sm
         mt-4 sm:mt-5 lg:mt-6
         leading-[22px] sm:leading-[24px] lg:leading-[26px]
@@ -44,7 +46,27 @@ export default function ClientCard() {
         level of service and convenience they provide.
       </p>
 
-      <p className="mt-6 lg:mt-8 font-semibold text-gray-800 text-sm">
+      <p
+        className="
+  font-dmsans
+  font-bold
+  text-[#0B111D]
+
+  text-[16px]
+  lg:text-[18px]
+
+  leading-[24px]
+  lg:leading-[26px]
+
+  tracking-[0]
+  uppercase
+  text-center
+
+  mt-[24px]
+  max-w-[330px]
+  mx-auto
+  "
+      >
         JENNIFER GOLDSTEIN
       </p>
     </div>
