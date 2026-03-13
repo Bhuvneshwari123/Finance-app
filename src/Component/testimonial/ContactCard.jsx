@@ -17,8 +17,7 @@ export default function ContactCard() {
       p-6 sm:p-7 md:p-8 lg:p-10
 
       text-white
-      bg-gradient-to-br from-[#14B8A6] to-[#D3BD00]
-
+bg-[linear-gradient(135deg,#D3BD00_0%,#14B8A6_100%)]
       flex flex-col justify-center
       "
     >
@@ -96,15 +95,29 @@ pb-[10px]
 
       <button
         className="
-        mt-6 sm:mt-8 lg:mt-12
-        bg-white text-black
-        px-5 sm:px-6 lg:px-8
-        py-2 lg:py-3
-        rounded-[12px]
-        text-sm lg:text-base
-        w-fit
-ml-auto
-        "
+  mt-6 sm:mt-8 lg:mt-12
+  bg-white
+
+  px-6 lg:px-8
+  py-3
+
+  rounded-[12px]
+
+  font-dmsans
+  font-medium
+
+  text-[#0B111D]
+
+  text-[16px]
+  sm:text-[18px]
+  lg:text-[24px]
+
+  leading-[100%]
+  tracking-[0]
+
+  w-fit
+  ml-auto
+  "
       >
         Contact Us
       </button>
